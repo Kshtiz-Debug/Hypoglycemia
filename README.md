@@ -213,7 +213,7 @@ It is **not intended to diagnose, treat, or replace professional medical advice*
 
 # 👨‍💻 Author
 
-**Chirag Garg**
+**Prakhar Singh**
 
 B.E. Computer Science & Engineering
 
