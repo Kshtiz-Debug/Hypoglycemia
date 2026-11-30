@@ -2,6 +2,14 @@
 
 An AI-powered web application that estimates the risk of hypoglycemia using non-invasive physiological signals, machine learning, and Generative AI.
 
+## 🌐 Live Demo
+
+Try the deployed application here: **[HypoSense AI Live](https://onrender.com)**
+
+> **Note:** Since the app is hosted on Render's free tier, the initial load may take **30–50 seconds** to wake up the server.
+
+---
+
 ## 🚀 Features
 
 - 📷 Real-time webcam-based monitoring
@@ -21,29 +29,28 @@ An AI-powered web application that estimates the risk of hypoglycemia using non-
 
 # 🏗️ System Architecture
 
-```
+Use code with caution.
 Webcam
-   │
-   ▼
+│
+▼
 Pulse & Blink Detection
-   │
-   ▼
+│
+▼
 User Inputs
 (Age, Glucose, Meal Gap, Symptoms)
-   │
-   ▼
+│
+▼
 Machine Learning Model
 (Random Forest Classifier)
-   │
-   ▼
+│
+▼
 Risk Prediction
-   │
-   ▼
+│
+▼
 Gemini AI
-   │
-   ▼
+│
+▼
 Personalized Explanation & Recommendations
-```
 
 ---
 
@@ -76,7 +83,6 @@ Personalized Explanation & Recommendations
 
 # 📂 Project Structure
 
-```
 HypoSense-AI/
 │
 ├── app.py
@@ -88,7 +94,6 @@ HypoSense-AI/
 ├── requirements.txt
 ├── README.md
 └── static/
-```
 
 ---
 
@@ -169,56 +174,36 @@ Clone the repository
 
 ```bash
 git clone https://github.com/yourusername/HypoSense-AI.git
-```
-
 Install dependencies
-
-```bash
+bash
 pip install -r requirements.txt
-```
-
+Use code with caution.
 Run the application
-
-```bash
+bash
 python app.py
-```
-
+Use code with caution.
 Open
-
-```
 http://127.0.0.1:5000
-```
 
----
+📸 Future Improvements
 
-# 📸 Future Improvements
+• Wearable sensor integration
+• Continuous glucose monitor (CGM) support
+• Cloud database
+• User authentication
+• Health history dashboard
+• Mobile application
+• Explainable AI dashboard
 
-- Wearable sensor integration
-- Continuous glucose monitor (CGM) support
-- Cloud database
-- User authentication
-- Health history dashboard
-- Mobile application
-- Explainable AI dashboard
-
----
-
-# ⚠️ Disclaimer
+⚠️ Disclaimer
 
 This application is designed for educational and research purposes only.
+It is not intended to diagnose, treat, or replace professional medical advice. Always consult a qualified healthcare professional for medical decisions.
 
-It is **not intended to diagnose, treat, or replace professional medical advice**. Always consult a qualified healthcare professional for medical decisions.
+👨‍💻 Author
 
----
-
-# 👨‍💻 Author
-
-**Prakhar Singh**
-
+Prakhar Singh
 B.E. Computer Science & Engineering
-
 BMS Institute of Technology & Management
 
----
-
-## ⭐ If you like this project, don't forget to Star the repository!
+⭐ If you like this project, don't forget to Star the repository!
