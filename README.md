@@ -4,9 +4,10 @@ An AI-powered web application that estimates the risk of hypoglycemia using non-
 
 ## 🌐 Live Demo
 
-Try the deployed application here: **[HypoSense AI Live](https://onrender.com)**
+Try the deployed application here: **[HypoSense AI Live](https://my-project01-3.onrender.com/)**
 
 > **Note:** Since the app is hosted on Render's free tier, the initial load may take **30–50 seconds** to wake up the server.
+
 
 ---
 
