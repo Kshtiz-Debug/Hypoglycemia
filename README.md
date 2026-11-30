@@ -1,13 +1,12 @@
-# 🩺 HypoSense AI – AI-Powered Hypoglycemia Risk Detection
+# 🩺 GlycoSense – AI-Powered Hypoglycemia Risk Detection
 
 An AI-powered web application that estimates the risk of hypoglycemia using non-invasive physiological signals, machine learning, and Generative AI.
 
 ## 🌐 Live Demo
 
-Try the deployed application here: **[HypoSense AI Live](https://my-project01-3.onrender.com/)**
+Try the deployed application here: **[GlycoSense Live](https://my-project01-3.onrender.com/)**
 
 > **Note:** Since the app is hosted on Render's free tier, the initial load may take **30–50 seconds** to wake up the server.
-
 
 ---
 
@@ -30,61 +29,63 @@ Try the deployed application here: **[HypoSense AI Live](https://my-project01-3.
 
 # 🏗️ System Architecture
 
-Use code with caution.
+```text
 Webcam
-│
-▼
+   │
+   ▼
 Pulse & Blink Detection
-│
-▼
+   │
+   ▼
 User Inputs
 (Age, Glucose, Meal Gap, Symptoms)
-│
-▼
+   │
+   ▼
 Machine Learning Model
 (Random Forest Classifier)
-│
-▼
+   │
+   ▼
 Risk Prediction
-│
-▼
+   │
+   ▼
 Gemini AI
-│
-▼
+   │
+   ▼
 Personalized Explanation & Recommendations
+🛠️ Technologies Used
+Frontend
+HTML5
 
----
+CSS3
 
-# 🛠️ Technologies Used
+JavaScript
 
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
-- MediaPipe FaceMesh
+MediaPipe FaceMesh
 
-### Backend
-- Python
-- Flask
+Backend
+Python
 
-### Machine Learning
-- Scikit-Learn
-- Random Forest Classifier
-- Pandas
-- NumPy
+Flask
 
-### Generative AI
-- Google Gemini API
+Machine Learning
+Scikit-Learn
 
-### Computer Vision
-- OpenCV
-- MediaPipe
+Random Forest Classifier
 
----
+Pandas
 
-# 📂 Project Structure
+NumPy
 
-HypoSense-AI/
+Generative AI
+Google Gemini API
+
+Computer Vision
+OpenCV
+
+MediaPipe
+
+📂 Project Structure
+Plaintext
+GlycoSense/
 │
 ├── app.py
 ├── train_risk.py
@@ -95,116 +96,130 @@ HypoSense-AI/
 ├── requirements.txt
 ├── README.md
 └── static/
-
----
-
-# 📈 Machine Learning
-
+📈 Machine Learning
 The model was trained using a combination of:
 
-- Pima Indians Diabetes Dataset
-- Synthetic physiological data
+Pima Indians Diabetes Dataset
+
+Synthetic physiological data
 
 Additional generated features:
 
-- Pulse Rate
-- Blink Rate
-- Hours Since Meal
-- Sweating
-- Dizziness
+Pulse Rate
+
+Blink Rate
+
+Hours Since Meal
+
+Sweating
+
+Dizziness
 
 Model Used:
 
-- Random Forest Classifier
+Random Forest Classifier
 
 Performance:
 
-- Accuracy: **96%**
-- Risk Classes:
-  - LOW
-  - MEDIUM
-  - HIGH
+Accuracy: 96%
 
----
+Risk Classes:
 
-# 🤖 Generative AI
+LOW
 
+MEDIUM
+
+HIGH
+
+🤖 Generative AI
 Gemini AI is used to:
 
-- Explain the prediction
-- Summarize physiological readings
-- Suggest preventive actions
-- Analyze uploaded medical reports
-- Answer health-related questions
+Explain the prediction
 
----
+Summarize physiological readings
 
-# 📊 Inputs
+Suggest preventive actions
 
+Analyze uploaded medical reports
+
+Answer health-related questions
+
+📊 Inputs
 The application considers:
 
-- Age
-- Last Blood Glucose Reading
-- Pulse Rate
-- Blink Rate
-- Meal Gap
-- Symptoms
-- Insulin Context
+Age
 
----
+Last Blood Glucose Reading
 
-# 📤 Outputs
+Pulse Rate
 
+Blink Rate
+
+Meal Gap
+
+Symptoms
+
+Insulin Context
+
+📤 Outputs
 The system predicts:
 
-- LOW Risk
-- MEDIUM Risk
-- HIGH Risk
+LOW Risk
+
+MEDIUM Risk
+
+HIGH Risk
 
 Along with:
 
-- AI Explanation
-- Suggested Actions
-- Health Summary
+AI Explanation
 
----
+Suggested Actions
 
-# ⚙️ Installation
+Health Summary
 
+⚙️ Installation
 Clone the repository
 
-```bash
-git clone https://github.com/yourusername/HypoSense-AI.git
+Bash
+git clone [https://github.com/Kshtiz-Debug/Hypoglycemia.git](https://github.com/Kshtiz-Debug/Hypoglycemia.git)
 Install dependencies
-bash
+
+Bash
 pip install -r requirements.txt
-Use code with caution.
 Run the application
-bash
+
+Bash
 python app.py
-Use code with caution.
 Open
-http://127.0.0.1:5000
 
+Plaintext
+[http://127.0.0.1:5000](http://127.0.0.1:5000)
 📸 Future Improvements
+Wearable sensor integration
 
-• Wearable sensor integration
-• Continuous glucose monitor (CGM) support
-• Cloud database
-• User authentication
-• Health history dashboard
-• Mobile application
-• Explainable AI dashboard
+Continuous glucose monitor (CGM) support
+
+Cloud database
+
+User authentication
+
+Health history dashboard
+
+Mobile application
+
+Explainable AI dashboard
 
 ⚠️ Disclaimer
-
 This application is designed for educational and research purposes only.
+
 It is not intended to diagnose, treat, or replace professional medical advice. Always consult a qualified healthcare professional for medical decisions.
 
 👨‍💻 Author
-
 Prakhar Singh
+
 B.E. Computer Science & Engineering
+
 BMS Institute of Technology & Management
 
 ⭐ If you like this project, don't forget to Star the repository!
